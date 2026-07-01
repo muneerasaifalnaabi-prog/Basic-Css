@@ -1,0 +1,81 @@
+/* Core & Reset Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    background-color: #fcfcfc;
+}
+
+/* Header (Flexbox Layout) */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #2c3e50;
+    color: white;
+}
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: color 0.3s ease;
+}
+.nav-links a:hover {
+    color: #3498db;
+}
+
+/* Hero Section (Background styling) */
+.hero-showcase {
+    background-color: #34495e;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+.hero-showcase h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+/* Content Area (Grid Layout + Box Model) */
+.content-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+.feature-card {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+.feature-card h3 {
+    margin-bottom: 12px;
+    color: #2c3e50;
+}
+.feature-card p {
+    line-height: 1.6;
+}
+
+/* Footer Section */
+.main-footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #2c3e50;
+    color: white;
+    margin-top: 40px;
+}

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nimbus | Control Panel</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+
+    <div class="topbar-left">
+      <span class="logo-box">N</span>
+      <span class="logo-text">Nimbus</span>
+    </div>
+
+    <div class="search-bar">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" placeholder="Search...">
+    </div>
+
+    <div class="topbar-right">
+
+      <button class="icon-btn">
+        <i class="fa-solid fa-bell"></i>
+        <span class="badge">5</span>
+      </button>
+
+      <button class="icon-btn">
+        <i class="fa-solid fa-envelope"></i>
+        <span class="badge badge-purple">2</span>
+      </button>
+
+      <div class="profile">
+        <span class="avatar">RA</span>
+        <div class="profile-text">
+          <span class="profile-name">Muneera Al Naabi</span>
+          <span class="profile-role">CEO</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-body">
+
+    <aside class="sidebar">
+
+      <p class="menu-label">Workspace</p>
+
+      <nav class="menu">
+
+        <a href="#" class="menu-link active">
+          <i class="fa-solid fa-chart-simple"></i> Overview
+        </a>
+
+        <div class="menu-group">
+          <input type="checkbox" id="toggle-analytics" class="menu-checkbox" checked>
+          <label for="toggle-analytics" class="menu-link menu-parent">
+            <i class="fa-solid fa-chart-line"></i> Analytics
+            <i class="fa-solid fa-chevron-down arrow"></i>
+          </label>
+          <div class="submenu">
+            <a href="#" class="submenu-link">Traffic</a>
+            <a href="#" class="submenu-link">Revenue</a>
+            <a href="#" class="submenu-link">Conversions</a>
+          </div>
+        </div>
+
+        <div class="menu-group">
+          <input type="checkbox" id="toggle-projects" class="menu-checkbox">
+          <label for="toggle-projects" class="menu-link menu-parent">
+            <i class="fa-solid fa-folder"></i> Projects
+            <i class="fa-solid fa-chevron-down arrow"></i>
+          </label>
+          <div class="submenu">
+            <a href="#" class="submenu-link">Active Sprints</a>
+            <a href="#" class="submenu-link">Archive</a>
+          </div>
+        </div>
+
+        <a href="#" class="menu-link"><i class="fa-solid fa-users"></i> Team</a>
+        <a href="#" class="menu-link"><i class="fa-solid fa-gear"></i> Settings</a>
+      </nav>
+
+      <div class="sidebar-promo">
+        <p class="promo-title">Upgrade to Pro</p>
+        <p class="promo-text">Unlock more dashboard tools.</p>
+        <button class="btn btn-light btn-full">Upgrade</button>
+      </div>
+    </aside>
+
+    <main class="main">
+
+      <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-text">
+          <span class="eyebrow">System Status: Active</span>
+          <h1>Your dashboard, <span>fully in sync.</span></h1>
+          <p>All your team stats, sales data, and activity — in one place.</p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary">Generate Report</button>
+            <button class="btn btn-ghost">View Roadmap</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-grid">
+
+        <article class="stat-card stat-blue">
+          <div class="stat-top">
+            <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+            <span class="trend trend-up">+12.4%</span>
+          </div>
+          <p class="stat-title">Active Users</p>
+          <p class="stat-value">48,210</p>
+        </article>
+
+        <article class="stat-card stat-purple">
+          <div class="stat-top">
+            <div class="stat-icon"><i class="fa-solid fa-wallet"></i></div>
+            <span class="trend trend-up">+8.1%</span>
+          </div>
+          <p class="stat-title">Revenue</p>
+          <p class="stat-value">$192.4k</p>
+        </article>
+
+        <article class="stat-card stat-teal">
+          <div class="stat-top">
+            <div class="stat-icon"><i class="fa-solid fa-bolt"></i></div>
+            <span class="trend trend-down">-3.2%</span>
+          </div>
+          <p class="stat-title">Churn Rate</p>
+          <p class="stat-value">2.18%</p>
+        </article>
+
+        <article class="stat-card stat-amber">
+          <div class="stat-top">
+            <div class="stat-icon"><i class="fa-solid fa-crosshair"></i></div>
+            <span class="trend trend-up">+5.6%</span>
+          </div>
+          <p class="stat-title">Targets Hit</p>
+          <p class="stat-value">86%</p>
+        </article>
+      </section>
+
+      <section class="content-grid">
+
+        <div class="card table-card">
+          <div class="card-head">
+            <h2>Recent Transactions</h2>
+            <button class="btn btn-secondary">Export</button>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Client</th>
+                  <th>Module</th>
+                  <th>Status</th>
+                  <th>Amount</th>
+                  <th>Date</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Al Fahad Group</td>
+                  <td>Retail Gateway</td>
+                  <td><span class="pill pill-success">Settled</span></td>
+                  <td>$12,400</td>
+                  <td>Jul 12, 2026</td>
+                </tr>
+                <tr>
+                  <td>Marina Holdings</td>
+                  <td>Core Framework</td>
+                  <td><span class="pill pill-pending">Pending</span></td>
+                  <td>$8,950</td>
+                  <td>Jul 18, 2026</td>
+                </tr>
+                <tr>
+                  <td>Sahara Logistics</td>
+                  <td>API Node v4</td>
+                  <td><span class="pill pill-success">Settled</span></td>
+                  <td>$21,000</td>
+                  <td>Jul 21, 2026</td>
+                </tr>
+                <tr>
+                  <td>Zenith Capital</td>
+                  <td>Client Viewport</td>
+                  <td><span class="pill pill-failed">Stalled</span></td>
+                  <td>$15,300</td>
+                  <td>Jul 24, 2026</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card chart-card">
+          <div class="card-head">
+            <h2>Weekly Activity</h2>
+          </div>
+          <div class="chart-bars">
+            <div class="bar" style="height:40%"></div>
+            <div class="bar" style="height:65%"></div>
+            <div class="bar" style="height:50%"></div>
+            <div class="bar" style="height:80%"></div>
+            <div class="bar" style="height:60%"></div>
+            <div class="bar" style="height:95%"></div>
+            <div class="bar" style="height:70%"></div>
+          </div>
+          <div class="chart-legend">
+            <span><i class="dot dot-blue"></i> Deploys</span>
+            <span><i class="dot dot-purple"></i> Reviews</span>
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+
+    <aside class="info-panel">
+
+      <div class="glass-card">
+        <h3>Team Status</h3>
+        <p class="glass-sub">Who's online right now</p>
+        <ul class="status-list">
+          <li><span class="dot-status online"></span> Design — 4 online</li>
+          <li><span class="dot-status online"></span> Engineering — 9 online</li>
+          <li><span class="dot-status away"></span> QA — idle</li>
+        </ul>
+      </div>
+
+      <div class="glass-card">
+        <h3>Upcoming Deadlines</h3>
+        <ul class="deadline-list">
+          <li>
+            <span class="deadline-date">Jul 02</span>
+            <span class="deadline-title">Sprint 14 Review</span>
+          </li>
+          <li>
+            <span class="deadline-date">Jul 05</span>
+            <span class="deadline-title">Server Deployment</span>
+          </li>
+          <li>
+            <span class="deadline-date">Jul 09</span>
+            <span class="deadline-title">Team Strategy Meeting</span>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2026 Nimbus. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Help</a>
+    </div>
+  </footer>
+
+</body>
+</html>
